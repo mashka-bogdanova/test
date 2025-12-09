@@ -1,0 +1,2 @@
+curl -X POST localhost:8080/posts -H "Content-Type: application/json" -d "{\"title":\"title\", \"price\":1, \"author\":\"mashk\", \"message\":\"hey\"}"
+
