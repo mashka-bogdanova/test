@@ -12,6 +12,7 @@ public class Post{
     LocalDateTime updatedAt;
 
 
+
     public Post(Long id, String title, int price, String author, String message) {
         this.id = id;
         this.title = title;

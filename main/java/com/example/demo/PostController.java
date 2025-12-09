@@ -31,6 +31,7 @@ public class PostController {
     public ResponseEntity<Post> getPostId(@PathVariable Long id){
         return ResponseEntity.ok(postList.get(Math.toIntExact(id)));
 
+
     }
 
     @PutMapping("/{id}")
